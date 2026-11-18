@@ -109,3 +109,7 @@ npm run test:e2e
 - Single-player local browser experience only (no networked multiplayer backend).
 - Water blocks use static lake/river level geometry with swimming physics rather than cellular automata fluid flow simulation.
 - Lighting from torches and crystal ore is baked into chunk vertex colors within a local radius rather than full multi-bounce global illumination.
+
+## Play more browser games
+
+Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
