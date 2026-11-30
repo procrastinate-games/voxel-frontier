@@ -1,6 +1,6 @@
 {
   "name": "voxel-frontier",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Voxel Frontier — A Browser-Based 3D Voxel Sandbox Game",
   "private": true,
   "type": "module",
