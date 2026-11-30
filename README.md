@@ -112,4 +112,4 @@ npm run test:e2e
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Voxel Frontier](https://procrastinate.games/games/voxel-frontier/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
