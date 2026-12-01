@@ -4,6 +4,10 @@
 
 Explore an endless deterministic procedural world across four distinct biomes, harvest resources, craft tools and building materials, construct illuminated shelters, encounter original frontier creatures, and save your worlds locally in the browser.
 
+Live: https://voxel-frontier.procrastinate.games/
+
+Progress and settings start fresh at the new address. The previous address, https://pg-voxel-frontier.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
+
 ---
 
 ## Quick Start
