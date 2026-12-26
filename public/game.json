@@ -20,7 +20,7 @@
   ],
   "languages": "English",
   "saveNote": "Worlds, block modifications, inventory, time of day, and settings are saved locally in IndexedDB and localStorage (pg:voxel-frontier:).",
-  "coverAlt": "Voxel Frontier 3D procedural landscape with green grasslands, oak and pine trees, mountains, and voxel blocks.",
+  "coverAlt": "A pickaxe strikes a block of iron ore beside an unfinished wooden shelter in a voxel landscape.",
   "accent": "lime",
   "startQuery": "",
   "featured": false,
